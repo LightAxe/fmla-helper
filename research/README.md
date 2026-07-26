@@ -24,9 +24,11 @@ Two tracks, produced 2026-07-26.
 | [eng/12-pdf-generation.md](eng/12-pdf-generation.md) | Filling the DOL AcroForm PDFs server-side |
 | [eng/13-architecture.md](eng/13-architecture.md) | Synthesis: the recommended system architecture |
 | [eng/14-wizard-cost-model.md](eng/14-wizard-cost-model.md) | Wizard-first design: three-tier interaction model, ~10× cost reduction |
+| [eng/15-site-layout.md](eng/15-site-layout.md) | Site tree, no-eligibility-screening posture, baked-in accessibility requirements |
 
 ## Track C — Market
 
 | Doc | Contents |
 |---|---|
 | [20-competitive-landscape.md](20-competitive-landscape.md) | Competitors, gap analysis, SEO opportunity, monetization benchmarks |
+| [21-governance-compliance.md](21-governance-compliance.md) | UPL, FTC, state health-data law, self-drafted ToS guidance, accessibility law |
