@@ -23,3 +23,10 @@ Two tracks, produced 2026-07-26.
 | [eng/11-claude-integration.md](eng/11-claude-integration.md) | Haiku over API: Anthropic API vs. Bedrock, agent design, prompt/tool architecture, safety |
 | [eng/12-pdf-generation.md](eng/12-pdf-generation.md) | Filling the DOL AcroForm PDFs server-side |
 | [eng/13-architecture.md](eng/13-architecture.md) | Synthesis: the recommended system architecture |
+| [eng/14-wizard-cost-model.md](eng/14-wizard-cost-model.md) | Wizard-first design: three-tier interaction model, ~10× cost reduction |
+
+## Track C — Market
+
+| Doc | Contents |
+|---|---|
+| [20-competitive-landscape.md](20-competitive-landscape.md) | Competitors, gap analysis, SEO opportunity, monetization benchmarks |
