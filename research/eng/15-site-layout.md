@@ -26,6 +26,9 @@ that follows from them.
 ```
 /                             Home — what it is, who it's for, trust signals, "Start" CTA
 ├── /wizard                   THE TOOL (SPA; strictly ad-free; no third-party scripts)
+│     assent                  clickwrap screen (checkbox + "By clicking 'Start my form,'
+│                             you agree…" + CT health-data consent line; repeated at
+│                             download — Meyer v. Uber pattern, see 21-governance §6)
 │     start                   free-text "what's going on?" box → tier-1 triage assist
 │     form-select             WH-380-E vs WH-380-F (own condition vs family member)
 │     people                  employee / employer / provider identity fields
@@ -46,7 +49,10 @@ that follows from them.
 ├── /for-providers            one-pager: the briefing sheet + 5-minute completion guide
 ├── /about                    who/why, open source, funding model, sources & review process
 ├── /privacy                  the ephemeral promise, spelled out precisely
-├── /terms                    clickwrap ToS (see 21-governance-compliance.md)
+├── /health-data-privacy      separate Consumer Health Data Privacy Policy — REQUIRED as its
+│                             own page with its own homepage link (RCW 19.373.020; see
+│                             21-governance-compliance.md §3)
+├── /terms                    clickwrap ToS (see 21-governance-compliance.md §6.3)
 ├── /donate
 └── /faq
 ```
