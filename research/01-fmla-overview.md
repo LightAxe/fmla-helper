@@ -124,7 +124,7 @@ Leave rights apply **equally to men and women**; fathers and mothers alike get b
 
 ### 3.3 Military exigency (brief)
 
-For the foreign deployment of a spouse, son, daughter, or parent: short-notice deployment, military events, urgent childcare and school activities, financial/legal arrangements, counseling, R&R (up to 15 days per event — UNVERIFIED detail, the R&R day count was not in the sections retrieved), post-deployment activities, parental care of the military member's parent (29 CFR 825.126(a)–(b); Fact Sheet #28M(c)). Certification uses form WH-384 (DOL forms page). May be taken intermittently (29 CFR 825.202(d)). Out of scope for v1 beyond recognition/redirect.
+For the foreign deployment of a spouse, son, daughter, or parent: short-notice deployment, military events, urgent childcare and school activities, financial/legal arrangements, counseling, R&R (leave "can be used for a period of 15 calendar days beginning on the date the military member commences each instance of Rest and Recuperation leave" — 29 CFR 825.126(b)(6)(ii), verified against current eCFR text), post-deployment activities, parental care of the military member's parent (29 CFR 825.126(a)–(b); Fact Sheet #28M(c)). Certification uses form WH-384 (DOL forms page). May be taken intermittently (29 CFR 825.202(d)). Out of scope for v1 beyond recognition/redirect.
 
 ---
 
@@ -139,7 +139,7 @@ This definition is the gate for both WH-380-E and WH-380-F. The chat agent must 
 - **Treatment** = includes examinations to determine if a serious health condition exists and evaluations of the condition; **excludes** routine physical, eye, or dental examinations (29 CFR 825.113(c)).
 - **Regimen of continuing treatment** = e.g., a course of **prescription** medication (like an antibiotic) or therapy requiring special equipment (like oxygen). Over-the-counter medicine, bed rest, fluids, and exercise that can be initiated without a provider visit do **not** by themselves count (29 CFR 825.113(c)).
 - **Health care provider** = MD/DO; podiatrist, dentist, clinical psychologist, optometrist, chiropractor (limited to manual spine manipulation to correct an X-ray-demonstrated subluxation); **nurse practitioner, nurse-midwife, clinical social worker, physician assistant**; Christian Science practitioner; any provider the employer's group health plan accepts for benefit claims; and foreign providers authorized in their country (29 CFR 825.125).
-- **Telehealth:** a telemedicine visit can count as an in-person treatment visit if criteria are met (Fact Sheet #28P, March 2025, citing DOL Field Assistance Bulletin No. 2020-8). The criteria per FAB 2020-8 are an examination/evaluation delivered by video conference — UNVERIFIED detail (the FAB itself was not retrieved); verify before hard-coding.
+- **Telehealth:** a telemedicine visit counts as an in-person treatment visit if it meets three criteria — it must (1) include "an examination, evaluation, or treatment by a health care provider"; (2) "be permitted and accepted by state licensing authorities"; and (3) "generally, should be performed by video conference." Communication methods that do not meet these criteria — "a simple telephone call, letter, email, or text message" — are insufficient by themselves (DOL Field Assistance Bulletin No. 2020-8, Dec. 29, 2020, verified from the FAB PDF itself; restated in Fact Sheet #28P, March 2025).
 
 ### 4.1 Route 1 — Inpatient care (825.114)
 
@@ -269,7 +269,7 @@ The regs (29 CFR 825.306(a)) require the medical certification to distinguish th
 | Intermittent/reduced — family care | Statement that intermittent leave is medically necessary for the care + estimated frequency and duration | 825.306(a)(8) |
 
 Other certification facts the tool needs (29 CFR 825.305; Fact Sheet #28G, March 2025):
-- Employer may require certification for serious-health-condition leave; must request it within **5 business days** of the leave notice (or leave start if unforeseen) (825.305(a)–(b)).
+- Employer may require certification for serious-health-condition leave; in most cases it **should** request it within **5 business days** of the leave notice (or leave start if unforeseen), and may request it later only if it "has reason to question the appropriateness of the leave or its duration" (825.305(a)–(b) — the regulation says "should," not "must"; a later request is not automatically invalid).
 - Employee has **15 calendar days** to return it, extended when not practicable despite diligent good-faith efforts, or if the employer allows more (825.305(b)).
 - **Incomplete/insufficient** certifications: employer must say in writing what's missing and give **7 calendar days** to cure (825.305(c)).
 - Failure to provide certification at all → leave may be denied (825.305(d), 825.313).
@@ -445,4 +445,4 @@ Sequence (29 CFR 825.300; Fact Sheet #28D "Employer Notification Requirements"; 
 
 - CFR quotations and cites: extracted from the eCFR API full-text XML of Part 825, dated 2026-07-23 (most recent issue date at retrieval time). ecfr.gov and dol.gov both block non-browser fetchers; the eCFR API worked directly, and DOL pages were captured via dol.gov (FS #28) and Internet Archive snapshots of dol.gov from June 2026 (other fact sheets, forms page).
 - Fact sheet revision dates as displayed: #28 (March 2025), #28G (March 2025), #28H (January 2024), #28I (March 2025), #28P (March 2025). DOL reorganized fact sheet content in the March 2025 refresh (e.g., #28G is now "Medical Certification..." and the serious-health-condition explainer moved to new **#28P**; a **#28Q** covers birth/placement; **#28M(a)/(b)/(c)** cover military caregiver/exigency).
-- Items marked **UNVERIFIED** above: the precise telemedicine criteria in FAB 2020-8; the 15-day R&R exigency detail; the current roster of state paid-leave programs; PWFA specifics. Each needs its own research pass before the tool asserts it.
+- Items marked **UNVERIFIED** above: the current roster of state paid-leave programs; PWFA specifics. Each needs its own research pass before the tool asserts it. (Resolved during verification, 2026-07-26: the FAB 2020-8 telemedicine criteria are now verified from the bulletin itself — see § 4; the 15-day R&R exigency detail is verified against 29 CFR 825.126(b)(6)(ii) — see § 3.3.)

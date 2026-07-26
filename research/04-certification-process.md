@@ -206,7 +206,7 @@ The certification is a *process*, not a document. Most FMLA denials that reach l
 ### Verification notes / UNVERIFIED items
 
 - All CFR quotations verified against eCFR current text (title 29 issue date 2026-07-23) via the official eCFR API on 2026-07-26.
-- WH-380-E statements verified against the June 2020 revision PDF (OMB expiration 6/30/2026), all four pages inspected. **WH-380-F was not separately inspected**; statements about it rest on 825.306(b), 1635.8(b)(3), and Fact Sheet #28G — parallel form-level instruction text on the F form is UNVERIFIED (worth pulling the F PDF for the forms/ research folder).
+- WH-380-E statements verified against the June 2020 revision PDF (OMB expiration 6/30/2026), all four pages inspected. WH-380-F was not separately inspected *for this document*, but its parallel instruction text has since been verified page-by-page against the pinned `research/forms/WH-380-F.pdf` — see `03-wh380f-field-guide.md` and the 2026-07-26 verification pass (`07-verification-report.md`); the F-form statements here are consistent with that inspection.
 - DOL Fact Sheet #77B and Field Assistance Bulletin 2022-2 are cited as referenced by Fact Sheet #28G; their contents were not independently fetched (UNVERIFIED beyond the 28G characterization).
 - The recommendation to use trackable delivery/keep copies is practitioner best practice, not a regulatory requirement (marked UNVERIFIED-as-law in §12.5).
 - Law-firm advisories (Troutman Pepper, Mintz, Littler) were used only for practical framing; every legal rule they describe was independently confirmed against the CFR text above.

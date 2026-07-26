@@ -188,9 +188,12 @@ it uses for any leave, never more than one hour (825.205(a)).
 
 - "Leave needed as needed / frequency unknown" → textbook *insufficient* (vague,
   non-responsive) certification; 7-day cure, then denial (825.305(c)).
-- **Lowballing frequency to look like a good employee.** The certified numbers function
-  as a soft ceiling: absences beyond them invite recertification and suspicion. Coach
-  users to have the provider estimate honestly across good and bad months.
+- **Lowballing frequency to look like a good employee.** The certified numbers are not
+  a hard cap — an employer may not deny absences merely for exceeding them (*Hansen v.
+  Fincantieri Marine Grp.*, 763 F.3d 832 (7th Cir. 2014)) — but exceeding them is a
+  "significant change in circumstances" permitting early recertification
+  (825.308(c)(2)) and invites suspicion (see §20). Coach users to have the provider
+  estimate honestly across good and bad months.
 - **Friday/Monday clustering.** Real migraine patterns can look like weekend-adjacent
   absenteeism; 825.308(e) lets the employer send the absence log to the provider and ask
   if it's consistent. Users should know this is lawful and not panic — but also that the
@@ -915,7 +918,7 @@ shift to **Permanent or Long Term** (see scenario 15).
 **(c) Leave type:** **Intermittent**, keyed to the treatment calendar: transport to and
 from infusions (825.124(a) expressly covers a family member "unable to transport
 himself or herself to the doctor"), presence during treatment, and **post-treatment
-care days** when side effects peak. Continuous blocks around surgery. Fact Sheet #28F's
+care days** when side effects peak. Continuous blocks around surgery. Fact Sheet #28G's
 "Trey" example is exactly this scenario — and its lesson is that the certification was
 bounced as **incomplete** because it omitted the spouse's *planned treatment dates*.
 
@@ -932,7 +935,7 @@ bounced as **incomplete** because it omitted the spouse's *planned treatment dat
   medications independently and requires assistance from a caregiver, including
   transportation to treatment and monitoring for complications."
 - *Part B-7:* infusion dates/cadence ("every 21 days × 6 cycles, beginning [date]") —
-  the Trey lesson: **dates in, or it comes back**.
+  the Trey lesson (#28G): **dates in, or it comes back**.
 - *Part B-10:* "Employee's care needed **4–5 days per 21-day cycle**; episodes of
   unanticipated incapacity (infection, severe nausea) **1–2 times per month, 1–2 days
   each**."
@@ -951,8 +954,10 @@ bounced as **incomplete** because it omitted the spouse's *planned treatment dat
   care only).
 
 **Sources:** 29 CFR 825.115(e), 825.120(a)(3), 825.122(b), 825.124;
+[Fact Sheet #28G](https://www.dol.gov/agencies/whd/fact-sheets/28g-fmla-serious-health-condition)
+("Trey" — verified in the #28G capture, not #28F);
 [Fact Sheet #28F](https://www.dol.gov/agencies/whd/fact-sheets/28f-fmla-qualifying-reasons)
-("Trey"; "Shaye" gastric-bypass example); DOL cancer-protections page (above).
+("Shaye" gastric-bypass example); DOL cancer-protections page (above).
 
 ## 14. Spouse in post-stroke rehabilitation
 
@@ -1068,7 +1073,8 @@ Letter FMLA2019-2-A).
   (**UNVERIFIED** — practice observation, not a sourced statistic).
 
 **Sources:** 29 CFR 825.114 (hospice named), 825.115(d), 825.124; Fact Sheet #28P
-("Maurice"; "Angelique" — psychological support for a child in hospice); Opinion Letter
+("Maurice"); Fact Sheet #28K ("Angelique" — psychological support for a 19-year-old
+daughter in hospice; the example lives in #28K, not #28P); Opinion Letter
 FMLA2019-2-A (Romans; Ballard);
 [Crossroads Hospice, FMLA FAQ](https://www.crossroadshospice.com/hospice-palliative-care-blog/2017/october/05/family-medical-leave-act-answering-questions-about-fmla/)
 (psychological care included; parent need not live with you).
@@ -1310,11 +1316,17 @@ precision:
    answer like "until transplant," "until the current episode resolves," or "prognosis
    measured in weeks to months."
 
-The inverse coaching matters too: **estimates function as ceilings.** Absences beyond
-the certified frequency/duration are a regulatory trigger for early recertification
-(825.308(c)(2)), and patterned absences can be sent back to the provider for a
-consistency check (825.308(e)). The honest high end of the realistic range — covering
-bad months and seasonal spikes — protects the user; optimistic averages invite fights.
+The inverse coaching matters too. **Estimates are a two-sided rule, and the agent must
+state both sides:** (1) an estimate is **not a cap** — an employer may not deny FMLA
+absences merely because they exceed the certified frequency/duration (*Hansen v.
+Fincantieri Marine Grp.*, 763 F.3d 832 (7th Cir. 2014): "an estimate, by definition, is
+not exact" and cannot be treated as a precise schedule); but (2) exceeding the estimate
+is a "significant change in circumstances" that lets the employer demand **early
+recertification** (825.308(c)(2) — its own example is exactly this), and patterned
+absences can be sent back to the provider for a consistency check (825.308(e)). So
+overages get challenged through recertification, not automatic denial — but they get
+challenged. The honest high end of the realistic range — covering bad months and
+seasonal spikes — protects the user; optimistic averages invite fights.
 
 ---
 
